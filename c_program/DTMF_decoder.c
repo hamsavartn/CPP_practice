@@ -84,20 +84,17 @@ char decode_dtmf(const float *samples) {
 
     return KEYPAD[max_row_idx][max_col_idx];
 }
-
 int main() {
     float sample_buffer[N]; 
     
     for (int i = 0; i < N; i++) {
         sample_buffer[i] = 0.0f;
     }
-
     char result = decode_dtmf(sample_buffer);
     if (result != '\0') {
         printf("Detected:%c\n", result);
     } else {
         printf("No valid tone detected.\n");
     }
-
     return 0;
 }
