@@ -11,6 +11,9 @@ int main() {
     scanf("%lf %lf", &num1, &num2);
 
     switch (operator) {
+        case '%':
+            result = (int)num1 % (int)num2;
+            break;
         case '^':
             result = pow(num1, num2);
             break; 
