@@ -1,6 +1,5 @@
 #include <stdio.h>
 #include <stdlib.h>
-//program for 2D array
 int main(){
     int nrows = 2;
 int ncols = 5;
